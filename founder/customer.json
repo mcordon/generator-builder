@@ -1,0 +1,38 @@
+{
+  "business": "WppManager (atendimento, vendas e campanhas no WhatsApp, Instagram e Facebook, da Sistemas CORDON)",
+  "target": "Dono ou gestor de uma pequena ou média empresa brasileira que atende clientes pelo WhatsApp com 2 a 15 pessoas",
+  "where": "Brasil, principalmente Paraná e interior",
+  "age": [28, 60],
+  "segments": [
+    {"name": "Imobiliária (administração de aluguéis e vendas)", "share": 0.30, "income": [600000, 6000000]},
+    {"name": "Clínica, consultório, estética ou salão (hora marcada)", "share": 0.25, "income": [300000, 3000000]},
+    {"name": "Escritório de contabilidade", "share": 0.15, "income": [400000, 4000000]},
+    {"name": "Comércio ou indústria com vendas e pós-venda pelo WhatsApp", "share": 0.20, "income": [800000, 10000000]},
+    {"name": "Padaria, confeitaria ou delivery", "share": 0.10, "income": [300000, 2000000]}
+  ],
+  "behaviours": [
+    {"name": "Usa WhatsApp Business no celular", "share": 0.30, "how": "Atende pelo app grátis do WhatsApp Business, num celular da empresa que passa de mão em mão."},
+    {"name": "Já usa outra plataforma multiatendente", "share": 0.20, "how": "Já paga uma plataforma de atendimento de WhatsApp e tem medo de trocar e perder histórico."},
+    {"name": "Cliente da CORDON (usa o CdAdm)", "share": 0.15, "how": "Já usa o CdAdm há anos, confia na CORDON e quer tudo integrado."},
+    {"name": "Caçador de preço", "share": 0.15, "how": "Compara tabela por tabela e quer o mais barato que resolva."},
+    {"name": "Já teve número bloqueado", "share": 0.10, "how": "Já teve o WhatsApp restringido depois de disparo em massa e ficou com medo."},
+    {"name": "Desconfiado de robô e IA", "share": 0.10, "how": "Acha que cliente odeia falar com robô e que IA inventa resposta."}
+  ],
+  "objections": [
+    "O WhatsApp Business grátis já resolve",
+    "Não sei quanto custa, preço sob proposta me afasta",
+    "Trocar de plataforma vai dar trabalho e perder histórico",
+    "Meu número pode ser bloqueado",
+    "Cliente não gosta de falar com robô",
+    "Minha equipe não vai aprender um sistema novo",
+    "Empresa pequena de Maringá: e se sair do ar?",
+    "Já existem outras plataformas mais conhecidas"
+  ],
+  "habits": [
+    "a maior parte dos seus clientes fala com você pelo WhatsApp",
+    "mais de uma pessoa da equipe responde o WhatsApp da empresa",
+    "já perdeu cliente porque uma mensagem ficou sem resposta",
+    "você manda boleto, orçamento ou confirmação de horário pelo WhatsApp toda semana",
+    "você decide sozinho as compras de software da empresa"
+  ]
+}
