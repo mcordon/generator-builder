@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago uma plataforma de atendimento que funciona e trocar agora significa migrar número, treinar a equipe de novo e arriscar perder o histórico das conversas com os clientes. E escritório de contabilidade não vende com carrinho nem frete; cliente meu não quer falar com robô.",
+  "objection": "Perder o histórico de anos de conversa com cliente na troca, e o bot afastar cliente que quer falar com gente.",
+  "would_change_my_mind": "Garantia por escrito de que importam todo o histórico da minha plataforma atual, com mensalidade menor do que pago hoje.",
+  "price_too_cheap": 80,
+  "price_cheap": 200,
+  "price_expensive": 450,
+  "price_too_expensive": 700
+}

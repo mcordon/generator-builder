@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Maeve",
+  "age": 57,
+  "segment": "Imobiliária (administração de aluguéis e vendas)",
+  "income": 2540000,
+  "behaviour": "Cliente da CORDON (usa o CdAdm)",
+  "behaviour_how": "Já usa o CdAdm há anos, confia na CORDON e quer tudo integrado.",
+  "objection": "Trocar de plataforma vai dar trabalho e perder histórico",
+  "habit": "já perdeu cliente porque uma mensagem ficou sem resposta"
+ },
+ {
+  "id": "P002",
+  "name": "Amara",
+  "age": 60,
+  "segment": "Escritório de contabilidade",
+  "income": 1475000,
+  "behaviour": "Cliente da CORDON (usa o CdAdm)",
+  "behaviour_how": "Já usa o CdAdm há anos, confia na CORDON e quer tudo integrado.",
+  "objection": "O WhatsApp Business grátis já resolve",
+  "habit": "você manda boleto, orçamento ou confirmação de horário pelo WhatsApp toda semana"
+ },
+ {
+  "id": "P003",
+  "name": "Yara",
+  "age": 58,
+  "segment": "Comércio ou indústria com vendas e pós-venda pelo WhatsApp",
+  "income": 2286000,
+  "behaviour": "Já usa outra plataforma multiatendente",
+  "behaviour_how": "Já paga uma plataforma de atendimento de WhatsApp e tem medo de trocar e perder histórico.",
+  "objection": "Não sei quanto custa, preço sob proposta me afasta",
+  "habit": "você decide sozinho as compras de software da empresa"
+ },
+ {
+  "id": "P004",
+  "name": "Leah",
+  "age": 32,
+  "segment": "Comércio ou indústria com vendas e pós-venda pelo WhatsApp",
+  "income": 9734000,
+  "behaviour": "Usa WhatsApp Business no celular",
+  "behaviour_how": "Atende pelo app grátis do WhatsApp Business, num celular da empresa que passa de mão em mão.",
+  "objection": "Cliente não gosta de falar com robô",
+  "habit": "mais de uma pessoa da equipe responde o WhatsApp da empresa"
+ },
+ {
+  "id": "P005",
+  "name": "Victor",
+  "age": 53,
+  "segment": "Imobiliária (administração de aluguéis e vendas)",
+  "income": 2557000,
+  "behaviour": "Usa WhatsApp Business no celular",
+  "behaviour_how": "Atende pelo app grátis do WhatsApp Business, num celular da empresa que passa de mão em mão.",
+  "objection": "Minha equipe não vai aprender um sistema novo",
+  "habit": "você manda boleto, orçamento ou confirmação de horário pelo WhatsApp toda semana"
+ },
+ {
+  "id": "P006",
+  "name": "Farah",
+  "age": 43,
+  "segment": "Imobiliária (administração de aluguéis e vendas)",
+  "income": 2988000,
+  "behaviour": "Usa WhatsApp Business no celular",
+  "behaviour_how": "Atende pelo app grátis do WhatsApp Business, num celular da empresa que passa de mão em mão.",
+  "objection": "Não sei quanto custa, preço sob proposta me afasta",
+  "habit": "já perdeu cliente porque uma mensagem ficou sem resposta"
+ },
+ {
+  "id": "P007",
+  "name": "Alma",
+  "age": 50,
+  "segment": "Escritório de contabilidade",
+  "income": 3549000,
+  "behaviour": "Já usa outra plataforma multiatendente",
+  "behaviour_how": "Já paga uma plataforma de atendimento de WhatsApp e tem medo de trocar e perder histórico.",
+  "objection": "Cliente não gosta de falar com robô",
+  "habit": "você decide sozinho as compras de software da empresa"
+ },
+ {
+  "id": "P008",
+  "name": "Min",
+  "age": 36,
+  "segment": "Padaria, confeitaria ou delivery",
+  "income": 639000,
+  "behaviour": "Cliente da CORDON (usa o CdAdm)",
+  "behaviour_how": "Já usa o CdAdm há anos, confia na CORDON e quer tudo integrado.",
+  "objection": "Trocar de plataforma vai dar trabalho e perder histórico",
+  "habit": "a maior parte dos seus clientes fala com você pelo WhatsApp"
+ },
+ {
+  "id": "P009",
+  "name": "Tomas",
+  "age": 34,
+  "segment": "Escritório de contabilidade",
+  "income": 2848000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara tabela por tabela e quer o mais barato que resolva.",
+  "objection": "Cliente não gosta de falar com robô",
+  "habit": "mais de uma pessoa da equipe responde o WhatsApp da empresa"
+ },
+ {
+  "id": "P010",
+  "name": "Ben",
+  "age": 43,
+  "segment": "Clínica, consultório, estética ou salão (hora marcada)",
+  "income": 2502000,
+  "behaviour": "Já teve número bloqueado",
+  "behaviour_how": "Já teve o WhatsApp restringido depois de disparo em massa e ficou com medo.",
+  "objection": "Empresa pequena de Maringá: e se sair do ar?",
+  "habit": "mais de uma pessoa da equipe responde o WhatsApp da empresa"
+ },
+ {
+  "id": "P011",
+  "name": "Tess",
+  "age": 40,
+  "segment": "Comércio ou indústria com vendas e pós-venda pelo WhatsApp",
+  "income": 9078000,
+  "behaviour": "Já usa outra plataforma multiatendente",
+  "behaviour_how": "Já paga uma plataforma de atendimento de WhatsApp e tem medo de trocar e perder histórico.",
+  "objection": "O WhatsApp Business grátis já resolve",
+  "habit": "você manda boleto, orçamento ou confirmação de horário pelo WhatsApp toda semana"
+ },
+ {
+  "id": "P012",
+  "name": "Ivy",
+  "age": 45,
+  "segment": "Imobiliária (administração de aluguéis e vendas)",
+  "income": 4648000,
+  "behaviour": "Desconfiado de robô e IA",
+  "behaviour_how": "Acha que cliente odeia falar com robô e que IA inventa resposta.",
+  "objection": "Meu número pode ser bloqueado",
+  "habit": "a maior parte dos seus clientes fala com você pelo WhatsApp"
+ },
+ {
+  "id": "P013",
+  "name": "Elena",
+  "age": 58,
+  "segment": "Clínica, consultório, estética ou salão (hora marcada)",
+  "income": 2147000,
+  "behaviour": "Usa WhatsApp Business no celular",
+  "behaviour_how": "Atende pelo app grátis do WhatsApp Business, num celular da empresa que passa de mão em mão.",
+  "objection": "Trocar de plataforma vai dar trabalho e perder histórico",
+  "habit": "a maior parte dos seus clientes fala com você pelo WhatsApp"
+ },
+ {
+  "id": "P014",
+  "name": "Esme",
+  "age": 31,
+  "segment": "Clínica, consultório, estética ou salão (hora marcada)",
+  "income": 1343000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara tabela por tabela e quer o mais barato que resolva.",
+  "objection": "Empresa pequena de Maringá: e se sair do ar?",
+  "habit": "você decide sozinho as compras de software da empresa"
+ },
+ {
+  "id": "P015",
+  "name": "Elle",
+  "age": 44,
+  "segment": "Padaria, confeitaria ou delivery",
+  "income": 1063000,
+  "behaviour": "Já usa outra plataforma multiatendente",
+  "behaviour_how": "Já paga uma plataforma de atendimento de WhatsApp e tem medo de trocar e perder histórico.",
+  "objection": "Não sei quanto custa, preço sob proposta me afasta",
+  "habit": "mais de uma pessoa da equipe responde o WhatsApp da empresa"
+ },
+ {
+  "id": "P016",
+  "name": "Beatriz",
+  "age": 28,
+  "segment": "Comércio ou indústria com vendas e pós-venda pelo WhatsApp",
+  "income": 1474000,
+  "behaviour": "Caçador de preço",
+  "behaviour_how": "Compara tabela por tabela e quer o mais barato que resolva.",
+  "objection": "O WhatsApp Business grátis já resolve",
+  "habit": "a maior parte dos seus clientes fala com você pelo WhatsApp"
+ },
+ {
+  "id": "P017",
+  "name": "Anya",
+  "age": 60,
+  "segment": "Imobiliária (administração de aluguéis e vendas)",
+  "income": 1327000,
+  "behaviour": "Usa WhatsApp Business no celular",
+  "behaviour_how": "Atende pelo app grátis do WhatsApp Business, num celular da empresa que passa de mão em mão.",
+  "objection": "Cliente não gosta de falar com robô",
+  "habit": "já perdeu cliente porque uma mensagem ficou sem resposta"
+ },
+ {
+  "id": "P018",
+  "name": "Nico",
+  "age": 44,
+  "segment": "Clínica, consultório, estética ou salão (hora marcada)",
+  "income": 1654000,
+  "behaviour": "Usa WhatsApp Business no celular",
+  "behaviour_how": "Atende pelo app grátis do WhatsApp Business, num celular da empresa que passa de mão em mão.",
+  "objection": "Minha equipe não vai aprender um sistema novo",
+  "habit": "você decide sozinho as compras de software da empresa"
+ },
+ {
+  "id": "P019",
+  "name": "Sofia",
+  "age": 56,
+  "segment": "Imobiliária (administração de aluguéis e vendas)",
+  "income": 1626000,
+  "behaviour": "Já teve número bloqueado",
+  "behaviour_how": "Já teve o WhatsApp restringido depois de disparo em massa e ficou com medo.",
+  "objection": "Cliente não gosta de falar com robô",
+  "habit": "mais de uma pessoa da equipe responde o WhatsApp da empresa"
+ },
+ {
+  "id": "P020",
+  "name": "Zoe",
+  "age": 29,
+  "segment": "Clínica, consultório, estética ou salão (hora marcada)",
+  "income": 1314000,
+  "behaviour": "Desconfiado de robô e IA",
+  "behaviour_how": "Acha que cliente odeia falar com robô e que IA inventa resposta.",
+  "objection": "Meu número pode ser bloqueado",
+  "habit": "já perdeu cliente porque uma mensagem ficou sem resposta"
+ }
+]

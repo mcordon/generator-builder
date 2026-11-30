@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Sim, já perdi cliente por mensagem sem resposta, mas pra testar eu tenho que conectar o meu número, e isso eu não arrisco. Fora isso, minha cliente quer falar com a recepcionista, não com robô, e IA respondendo dúvida de procedimento me dá arrepio.",
+  "objection": "Meu número pode ser bloqueado com esse negócio de campanha em massa e número comum, e aí eu perco a agenda inteira. E a IA pode inventar preço ou cuidado pós-procedimento pra uma cliente.",
+  "would_change_my_mind": "Fazer o teste só com a API oficial da Meta, garantia por escrito do que acontece se o número for restringido, e eu poder desligar a IA e usar só o painel com várias atendentes e a agenda no Google Calendar. Indicação de outra clínica que usa há tempo também pesaria.",
+  "price_too_cheap": 49,
+  "price_cheap": 129,
+  "price_expensive": 349,
+  "price_too_expensive": 600
+}

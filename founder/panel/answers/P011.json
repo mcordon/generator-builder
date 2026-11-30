@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago uma plataforma multiatendente que funciona, a equipe está acostumada e todo o histórico de clientes está lá. Trocar no meio da semana de boletos e orçamentos para testar outra coisa não compensa.",
+  "objection": "Medo de perder o histórico das conversas na migração e de o número ficar fora do ar ou restringido na troca. E 'mensalidade por proposta' sem preço na tela me cheira a caro.",
+  "would_change_my_mind": "Garantia por escrito de que importam todo o meu histórico da plataforma atual sem o número cair, mais um preço fechado na tela menor ou igual ao que pago hoje.",
+  "price_too_cheap": 80,
+  "price_cheap": 200,
+  "price_expensive": 450,
+  "price_too_expensive": 800
+}

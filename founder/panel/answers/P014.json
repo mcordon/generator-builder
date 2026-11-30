@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Até faria o teste de 15 dias, mas 'adesão e mensalidade por proposta' para mim é sinal de caro: não consigo comparar com as tabelas dos concorrentes, e para agendar cliente de salão já tenho opção mais barata. Sem preço na tela, não fecho.",
+  "objection": "Não saber quanto vou pagar e ainda ter adesão. E é uma empresa pequena de Maringá: se sair do ar, minha agenda para junto.",
+  "would_change_my_mind": "Uma tabela de preço publicada, sem adesão, com um plano só de agenda + atendimento abaixo de uns R$150 por mês, que eu consiga comparar.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 220,
+  "price_too_expensive": 400
+}

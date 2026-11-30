@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "O WhatsApp Business grátis já dá conta do meu atendimento, e uma ferramenta com adesão e mensalidade 'por proposta' eu nem consigo comparar com as outras. Se não tem preço na tabela, já imagino que é caro.",
+  "objection": "Não sei quanto vai custar depois dos 15 dias; 'adesão e mensalidade por proposta' para mim é sinal de que vão me empurrar um valor alto, e eu nem sei se preciso de bot e campanha em massa.",
+  "would_change_my_mind": "Uma tabela de preço aberta, sem taxa de adesão, com um plano básico barato para poucos atendentes que eu possa comparar com os concorrentes.",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

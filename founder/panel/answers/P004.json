@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "O celular da empresa passando de mão em mão já me dá dor de cabeça todo dia, então vários atendentes no mesmo número com fila e histórico eu quero. Faço o teste de 15 dias porque é grátis e sem fidelidade, mas pago pelo painel, não pelo robô.",
+  "objection": "Cliente não gosta de falar com robô, e não quero ninguém travado num menu de bot. E 'mensalidade por proposta' me deixa com o pé atrás: se não mostram o preço, normalmente é caro.",
+  "would_change_my_mind": "Se a proposta depois do teste vier acima de uns R$ 600 por mês, eu volto pro celular compartilhado.",
+  "price_too_cheap": 50,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 700
+}

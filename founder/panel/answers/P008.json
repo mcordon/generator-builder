@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "Já confio na CORDON e uso o CdAdm há anos; se o boleto e a nota saem direto do chat, isso me poupa tempo todo dia. Com 15 dias grátis e sem multa, eu testo, e se der certo eu assino.",
+  "objection": "Tenho medo de trocar o jeito que atendo hoje no WhatsApp, perder conversas antigas e meu número ser bloqueado. E 'mensalidade por proposta' me deixa desconfiada do preço final.",
+  "would_change_my_mind": "Se no teste eu perder o histórico das conversas ou o número for restringido, eu desisto. Ou se a proposta vier bem acima do que pago no CdAdm.",
+  "price_too_cheap": 50,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 700
+}

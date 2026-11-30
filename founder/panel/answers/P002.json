@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Eu mando boleto e cobrança para cliente toda semana pelo WhatsApp e já confio na CORDON há anos; se o boleto e a nota do CdAdm saem direto no chat, isso economiza tempo da minha equipe. Como o teste é de 15 dias sem adesão e sem fidelidade, eu testo, e se a integração funcionar de verdade eu assino.",
+  "objection": "O WhatsApp Business grátis já resolve boa parte, e a mensalidade é 'por proposta', então não sei quanto vou pagar. Bot de venda com carrinho e frete não serve para escritório de contabilidade; só me interessa a parte de atendimento com vários atendentes e a integração com o CdAdm.",
+  "would_change_my_mind": "Se a proposta depois do teste vier cara para o que eu uso, ou se a integração com o CdAdm não mandar o boleto e a nota sem retrabalho, eu volto para o WhatsApp Business grátis.",
+  "price_too_cheap": 50,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 800
+}

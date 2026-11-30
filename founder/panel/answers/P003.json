@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Já pago uma plataforma de atendimento que funciona e a equipe está acostumada. Trocar agora, sem nem saber quanto custa, para ter um bot e umas integrações a mais não compensa o risco de perder anos de histórico de conversa com cliente.",
+  "objection": "Perder o histórico de atendimento e pós-venda ao migrar, e entrar num teste de 15 dias sem saber o preço: se depois vier uma proposta cara, perdi tempo e baguncei a equipe.",
+  "would_change_my_mind": "Preço publicado e menor que o que pago hoje, com a migração do histórico das conversas da plataforma atual garantida por escrito.",
+  "price_too_cheap": 100,
+  "price_cheap": 250,
+  "price_expensive": 600,
+  "price_too_expensive": 1000
+}

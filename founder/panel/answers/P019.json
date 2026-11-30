@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Hoje são três ou quatro pessoas mexendo no mesmo WhatsApp e ninguém sabe quem respondeu o inquilino. Um painel com fila e histórico eu preciso, e 15 dias sem adesão e sem fidelidade dá para testar sem perder nada. O bot e o disparo em massa eu deixaria desligados no começo.",
+  "objection": "Já tive número bloqueado e não quero passar por isso de novo; e cliente de imobiliária não gosta de falar com robô. Também me incomoda o preço ser 'por proposta', parece que vão cobrar conforme a minha cara.",
+  "would_change_my_mind": "Se no teste o número der qualquer problema de restrição, ou se a proposta vier acima de uns mil reais por mês, eu cancelo.",
+  "price_too_cheap": 80,
+  "price_cheap": 250,
+  "price_expensive": 700,
+  "price_too_expensive": 1200
+}

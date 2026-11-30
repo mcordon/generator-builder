@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Meu negócio vive de confiança com inquilino e proprietário, e eu não vou colocar um robô com IA respondendo sobre contrato, repasse ou visita no meu WhatsApp. E campanha em massa no número comum é justamente o que eu ouço que faz o número ser bloqueado; se cair, eu perco todo o meu histórico de clientes.",
+  "objection": "Meu número pode ser bloqueado, e a IA pode inventar uma resposta sobre valor de aluguel ou contrato para um cliente meu. Dizer que tem 'proteções' não me garante nada.",
+  "would_change_my_mind": "Ver outra imobiliária do meu tamanho usando há mais de um ano sem bloqueio, e poder usar só o painel com vários atendentes e o repasse do CdAdm, com o robô e a IA desligados.",
+  "price_too_cheap": 50,
+  "price_cheap": 150,
+  "price_expensive": 400,
+  "price_too_expensive": 700
+}
